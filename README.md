@@ -1,4 +1,3 @@
-# Stopwatch
 # PyQt5 Stopwatch
 
 Simple stopwatch GUI built with PyQt5. Displays elapsed time with controls to start, stop, and reset.
