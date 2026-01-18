@@ -1,5 +1,4 @@
 # Stopwatch
-A short README.md for the PyQt5 stopwatch application.
 # PyQt5 Stopwatch
 
 Simple stopwatch GUI built with PyQt5. Displays elapsed time with controls to start, stop, and reset.
